@@ -12,4 +12,4 @@ Each phase will be explained in detail in the following sections.
 
 Prior to modeling we need to gather enough data to build such models. This can be done by ingestion of IoT telemetry and maintenance logs.
 
-
+![Data acquisition](https://github.com/ACM-PdM/predictive_maintenance/blob/main/assets/Data%20Acquisition.png)
