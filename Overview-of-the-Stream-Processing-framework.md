@@ -45,3 +45,7 @@ In addition, static data and maintenance logs will be used under the hypothesis 
 
 4. MlFlow will be used to track performance and register models. When the models are set to Production stage, then MLflow will allow us to serve the model both on batch mode or real-time mode.
 
+## Scoring and Dashboard
+
+New feature data, stored in a Databricks Delta table by the featurization job, is passed to the model to generate predictions. This process is orchestrated by a Web Job, which runs using MLflow model serving in real-time mode. Then, the predictions are written to another Delta table. Finally, this informaiton is presented in the Dashboard, which can access and render both the predictions and real-time aggregates. The diagram for this phase is described as follows:
+
