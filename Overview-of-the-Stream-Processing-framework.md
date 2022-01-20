@@ -14,6 +14,14 @@ Prior to modeling we need to gather enough data to build such models. This can b
 
 ![Data acquisition](https://github.com/ACM-PdM/predictive_maintenance/blob/main/assets/Data%20Acquisition.png)
 
+1. The PLC (Programmable Logic Controller) is attached to a RPi (Raspberry Pi). Raspberry Pi will use Azure IoT Edge to be able to send telemetry data to the IoT hub.
+
+2. The IoT hub will send data in real time using Apache Avro files.
+
+3. Apache Structures Streaming will be used to extract features in real-time as data comes, and will append the data to a Databricks Delta Table.
+
+4. For the modeling phase, the telemetry table and other maintenance logs and static data are consolidated to create a single dataset.
+
 
 ## Modeling
 
