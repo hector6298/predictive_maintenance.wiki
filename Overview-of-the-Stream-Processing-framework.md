@@ -18,3 +18,4 @@ Prior to modeling we need to gather enough data to build such models. This can b
 ## Modeling
 
 ![Modeling](https://github.com/ACM-PdM/predictive_maintenance/blob/main/assets/Modeling.png)
+
