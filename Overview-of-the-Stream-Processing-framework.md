@@ -49,3 +49,4 @@ In addition, static data and maintenance logs will be used under the hypothesis 
 
 New feature data, stored in a Databricks Delta table by the featurization job, is passed to the model to generate predictions. This process is orchestrated by a Web Job, which runs using MLflow model serving in real-time mode. Then, the predictions are written to another Delta table. Finally, this informaiton is presented in the Dashboard, which can access and render both the predictions and real-time aggregates. The diagram for this phase is described as follows:
 
+![dashboard](https://github.com/ACM-PdM/predictive_maintenance/blob/main/assets/dashboard.png)
