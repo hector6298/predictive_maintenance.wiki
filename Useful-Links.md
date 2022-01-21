@@ -12,3 +12,8 @@
 ## Data Visualization
 
 - How to create real-time dashboards with Power BI [here](https://docs.microsoft.com/en-us/power-bi/connect-data/service-real-time-streaming)
+
+
+## Automating tasks on local computer
+
+- On Windows with Powershell [here](https://active-directory-wp.com/docs/Usage/How_to_add_a_cron_job_on_Windows/Scheduled_tasks_and_cron_jobs_on_Windows/index.html#:~:text=On%20Microsoft%20Windows%2C%20cron%20jobs,tasks%20on%20all%20operating%20systems.)
