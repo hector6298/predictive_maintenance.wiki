@@ -54,3 +54,8 @@ In addition, static data and maintenance logs will be used under the hypothesis 
 
 ## Scoring and Dashboard
 
+Here, the model is loaded and inference is performed on new data, stored on Databricks Delta tables. The difference with the stream processing framework is that the model does not need to be contained on a web service and a scheduled job can be created to perform the inference. Predictions are written to another Delta table and Power Bi is used to generate dashboards using both the predictions and the agregated. The dashboard will be automatically updated regularly as well.
+
+![batch dashboard](https://github.com/ACM-PdM/predictive_maintenance/blob/main/assets/Batch%20dashboard.png)
+
+
