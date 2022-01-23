@@ -7,6 +7,7 @@
 ## IoT
 - Connect IoT device to Azure IoT Hub [here](https://docs.microsoft.com/en-us/azure/iot-develop/tutorial-connect-device?pivots=programming-language-python)
 - Send data from PLC to Raspberry Pi to Azure IoT hub [here](https://www.hackster.io/waltercoan/azure-iot-edge-reading-data-from-plc-industrial-iot-ef8214)
+- Setup Pyspark streaming for incoming data from azure eventHubs [here](https://docs.microsoft.com/en-us/azure/databricks/spark/latest/structured-streaming/streaming-event-hubs)
 
 
 ## Data Visualization
