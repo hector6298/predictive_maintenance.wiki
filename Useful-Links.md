@@ -17,3 +17,7 @@
 ## Automating tasks on local computer
 
 - On Windows with Powershell [here](https://active-directory-wp.com/docs/Usage/How_to_add_a_cron_job_on_Windows/Scheduled_tasks_and_cron_jobs_on_Windows/index.html#:~:text=On%20Microsoft%20Windows%2C%20cron%20jobs,tasks%20on%20all%20operating%20systems.)
+
+
+## Production
+- Spark streaming in production [here](https://docs.databricks.com/spark/latest/structured-streaming/production.html)
