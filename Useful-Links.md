@@ -5,6 +5,7 @@
 - Azure guide on predictive maintenance [here](https://docs.microsoft.com/en-us/azure/architecture/data-science-process/predictive-maintenance-playbook)
 
 ## IoT
+- Create IoT Edge device [here](https://docs.microsoft.com/en-us/azure/iot-edge/how-to-provision-single-device-linux-symmetric?view=iotedge-2020-11&tabs=azure-portal#install-iot-edge)
 - Connect IoT device to Azure IoT Hub [here](https://docs.microsoft.com/en-us/azure/iot-develop/tutorial-connect-device?pivots=programming-language-python)
 - Send data from PLC to Raspberry Pi to Azure IoT hub [here](https://www.hackster.io/waltercoan/azure-iot-edge-reading-data-from-plc-industrial-iot-ef8214)
 - Setup Pyspark streaming for incoming data from azure eventHubs [azure docs](https://docs.microsoft.com/en-us/azure/databricks/spark/latest/structured-streaming/streaming-event-hubs), [pyspark docs](https://github.com/Azure/azure-event-hubs-spark/blob/master/docs/PySpark/structured-streaming-pyspark.md#reading-data-from-event-hubs)
