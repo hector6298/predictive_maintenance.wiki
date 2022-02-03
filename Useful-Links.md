@@ -27,3 +27,4 @@
 - Getting started with Azure IoT solutions [here](https://docs.microsoft.com/en-us/azure/architecture/reference-architectures/iot/iot-architecture-overview)
 - Predictive maintenance with the intelligent IoT Edge [here](https://docs.microsoft.com/en-us/azure/architecture/example-scenario/predictive-maintenance/iot-predictive-maintenance)
 - Azure IoT reference architecture [here](https://docs.microsoft.com/en-us/azure/architecture/reference-architectures/iot)
+- Condition monitoring architechture [here](https://docs.microsoft.com/en-us/azure/architecture/solution-ideas/articles/condition-monitoring)
