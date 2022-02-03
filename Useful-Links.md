@@ -28,3 +28,7 @@
 - Predictive maintenance with the intelligent IoT Edge [here](https://docs.microsoft.com/en-us/azure/architecture/example-scenario/predictive-maintenance/iot-predictive-maintenance)
 - Azure IoT reference architecture [here](https://docs.microsoft.com/en-us/azure/architecture/reference-architectures/iot)
 - Condition monitoring architechture [here](https://docs.microsoft.com/en-us/azure/architecture/solution-ideas/articles/condition-monitoring)
+
+## Microservices for Industrial IoT
+- Github repo [here](https://github.com/Azure/Industrial-IoT/tree/master)
+- Github pages Industrial IoT [here](https://azure.github.io/Industrial-IoT/)
