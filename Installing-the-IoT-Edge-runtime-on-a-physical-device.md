@@ -45,7 +45,12 @@ az iot hub device-identity connection-string show --device-id [device_id] --hub-
 
 4. Download the repository configuration package that mathces the OS of the device.
   
-  4.1 For Ubuntu Server
+  4.1 For Raspberry OS
+```
+curl https://packages.microsoft.com/config/debian/stretch/multiarch/prod.list > ./microsoft-prod.list
+```
+
+  4.2 For Ubuntu Server
 ```
 curl https://packages.microsoft.com/config/ubuntu/18.04/multiarch/prod.list > ./microsoft-prod.list
 ```
@@ -56,17 +61,11 @@ curl https://packages.microsoft.com/keys/microsoft.asc | gpg --dearmor > microso
 sudo cp ./microsoft.gpg /etc/apt/trusted.gpg.d/
 ```
 
-Now, we have to install a container engine on our edge device. IoT edge only supports Moby
+5. Now, we have to install a container engine on our edge device. IoT edge only supports Moby
 ```
 sudo apt-get update
 sudo apt-get install moby-engine
 ```
-4.2 For Raspberry OS with Debian Buster (10):
-
-```
-curl -sSL get.docker.com | sh && sudo usermod pi -aG docker && sudo reboot
-```
-
 
 6. Install the IoT Edge runtime
 ```
