@@ -57,19 +57,22 @@ curl https://packages.microsoft.com/config/ubuntu/18.04/multiarch/prod.list > ./
 
 Then, do:
 ```
-curl https://packages.microsoft.com/keys/microsoft.asc | gpg --dearmor > microsoft.gpg 
-sudo cp ./microsoft.gpg /etc/apt/trusted.gpg.d/
+sudo cp ./microsoft-prod.list /etc/apt/sources.list.d/ && \
+curl https://packages.microsoft.com/keys/microsoft.asc | gpg --dearmor > microsoft.gpg && \
+sudo cp ./microsoft.gpg /etc/apt/trusted.gpg.d/ && \
+sudo apt-get update && \
 ```
 
-5. Now, we have to install a container engine on our edge device. IoT edge only supports Moby
+5. Now, we have to install a container engine on our edge device.
 ```
 sudo apt-get update
-sudo apt-get install moby-engine
+curl -sSL get.docker.com | sh && sudo usermod pi -aG docker && sudo reboot
 ```
 
 6. Install the IoT Edge runtime
 ```
-sudo apt-get install aziot-edge
+sudo apt-get -y install iotedge
+
 ```
 
 7. Provision the device with its cloud identity
