@@ -71,7 +71,7 @@ curl -sSL get.docker.com | sh && sudo usermod pi -aG docker && sudo reboot
 
 6. Install the IoT Edge runtime
 ```
-sudo apt-get -y install iotedge
+sudo apt-get install aziot-edge
 
 ```
 
