@@ -10,6 +10,10 @@
 - Send data from PLC to Raspberry Pi to Azure IoT hub [here](https://www.hackster.io/waltercoan/azure-iot-edge-reading-data-from-plc-industrial-iot-ef8214)
 - Setup Pyspark streaming for incoming data from azure eventHubs [azure docs](https://docs.microsoft.com/en-us/azure/databricks/spark/latest/structured-streaming/streaming-event-hubs), [pyspark docs](https://github.com/Azure/azure-event-hubs-spark/blob/master/docs/PySpark/structured-streaming-pyspark.md#reading-data-from-event-hubs)
 
+## Training
+
+- Send telemetry to azure blob storage for future training [here](https://docs.microsoft.com/en-us/azure/iot-edge/tutorial-machine-learning-edge-02-prepare-environment?view=iotedge-2020-11)
+
 ## Data Visualization
 
 - How to create real-time dashboards with Power BI [here](https://docs.microsoft.com/en-us/power-bi/connect-data/service-real-time-streaming)
