@@ -37,3 +37,7 @@
 ## Microservices for Industrial IoT
 - Github repo [here](https://github.com/Azure/Industrial-IoT/tree/master)
 - Github pages Industrial IoT [here](https://azure.github.io/Industrial-IoT/)
+
+## Apache Airflow
+
+- How to use docker client inside airflow that runs on docker-compose [here](https://towardsdev.com/using-docker-inside-airflow-when-running-through-docker-compose-835364d11d3c)
